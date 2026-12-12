@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:33:35Z",
+ "generated_at": "2026-12-12T06:15:03Z",
  "summary": {
   "listings": 80,
   "freshness": {
@@ -10,19 +10,31 @@
   },
   "problems": 6,
   "last_run": {
-   "run_id": 478,
-   "started_at": "2026-12-12T05:33:35Z",
-   "finished_at": "2026-12-12T05:33:35Z",
-   "tier": "browser",
-   "platforms": "ozon,wb,ym",
-   "n_ok": 24,
+   "run_id": 479,
+   "started_at": "2026-12-12T06:15:03Z",
+   "finished_at": "2026-12-12T06:15:03Z",
+   "tier": "priority",
+   "platforms": "wb",
+   "n_ok": 2,
    "n_error": 0,
-   "n_not_found": 10,
+   "n_not_found": 0,
    "n_out_of_stock": 0,
    "n_captcha": 0
   }
  },
  "runs": [
+  {
+   "run_id": 479,
+   "started_at": "2026-12-12T06:15:03Z",
+   "finished_at": "2026-12-12T06:15:03Z",
+   "tier": "priority",
+   "platforms": "wb",
+   "n_ok": 2,
+   "n_error": 0,
+   "n_not_found": 0,
+   "n_out_of_stock": 0,
+   "n_captcha": 0
+  },
   {
    "run_id": 478,
    "started_at": "2026-12-12T05:33:35Z",
@@ -123,18 +135,6 @@
    "run_id": 470,
    "started_at": "2026-12-11T03:15:03Z",
    "finished_at": "2026-12-11T03:15:19Z",
-   "tier": "all",
-   "platforms": "ozon,site,wb,ym",
-   "n_ok": 74,
-   "n_error": 0,
-   "n_not_found": 6,
-   "n_out_of_stock": 0,
-   "n_captcha": 0
-  },
-  {
-   "run_id": 469,
-   "started_at": "2026-12-10T15:15:03Z",
-   "finished_at": "2026-12-10T15:15:19Z",
    "tier": "all",
    "platforms": "ozon,site,wb,ym",
    "n_ok": 74,
@@ -282,7 +282,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-12T03:15:20Z",
+   "seller_checked_at": "2026-12-12T06:15:03Z",
    "seller_error": null,
    "price_main": 3374.0,
    "price_card": null,
@@ -347,7 +347,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-12T03:15:20Z",
+   "seller_checked_at": "2026-12-12T06:15:03Z",
    "seller_error": null,
    "price_main": 5201.0,
    "price_card": 5044.0,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T15:15:18Z",
+ "generated_at": "2026-12-14T03:15:18Z",
  "summary": {
   "listings": 80,
   "freshness": {
@@ -10,9 +10,9 @@
   },
   "problems": 6,
   "last_run": {
-   "run_id": 490,
-   "started_at": "2026-12-13T15:15:03Z",
-   "finished_at": "2026-12-13T15:15:18Z",
+   "run_id": 491,
+   "started_at": "2026-12-14T03:15:03Z",
+   "finished_at": "2026-12-14T03:15:18Z",
    "tier": "all",
    "platforms": "ozon,site,wb,ym",
    "n_ok": 74,
@@ -23,6 +23,18 @@
   }
  },
  "runs": [
+  {
+   "run_id": 491,
+   "started_at": "2026-12-14T03:15:03Z",
+   "finished_at": "2026-12-14T03:15:18Z",
+   "tier": "all",
+   "platforms": "ozon,site,wb,ym",
+   "n_ok": 74,
+   "n_error": 0,
+   "n_not_found": 6,
+   "n_out_of_stock": 0,
+   "n_captcha": 0
+  },
   {
    "run_id": 490,
    "started_at": "2026-12-13T15:15:03Z",
@@ -130,18 +142,6 @@
    "n_not_found": 10,
    "n_out_of_stock": 0,
    "n_captcha": 0
-  },
-  {
-   "run_id": 481,
-   "started_at": "2026-12-12T12:15:04Z",
-   "finished_at": "2026-12-12T12:15:04Z",
-   "tier": "priority",
-   "platforms": "wb",
-   "n_ok": 2,
-   "n_error": 0,
-   "n_not_found": 0,
-   "n_out_of_stock": 0,
-   "n_captcha": 0
   }
  ],
  "problems": [
@@ -156,7 +156,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon"
   },
   {
@@ -170,7 +170,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon"
   },
   {
@@ -184,7 +184,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon",
    "price_main": 2170.0,
    "price_card": 1953.0,
@@ -201,7 +201,7 @@
    "web_error": "таймаут",
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon"
   },
   {
@@ -211,7 +211,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "not_found",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": "на сайте нет товара «Витамины К2 И Д3 (5",
    "freshness": "свежо",
    "seller_status": null,
@@ -229,7 +229,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon"
   }
  ],
@@ -245,7 +245,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -255,7 +255,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -276,7 +276,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 3374.0,
    "price_card": null,
@@ -293,7 +293,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2992.0,
    "price_card": 2992.0,
@@ -310,7 +310,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -320,7 +320,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -341,7 +341,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 5201.0,
    "price_card": 5044.0,
@@ -358,7 +358,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 4303.0,
    "price_card": 4303.0,
@@ -375,7 +375,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null,
    "price_main": 7037.0,
    "price_card": 6333.0,
@@ -388,7 +388,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -409,7 +409,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 7441.0,
    "price_card": 7217.0,
@@ -426,7 +426,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 6231.0,
    "price_card": 6231.0,
@@ -443,7 +443,7 @@
    "web_error": "Ozon",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -453,7 +453,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -474,7 +474,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 1959.0,
    "price_card": 1900.0,
@@ -491,7 +491,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -505,7 +505,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -515,7 +515,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -536,7 +536,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2227.0,
    "price_card": 2160.0,
@@ -553,7 +553,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -567,7 +567,7 @@
    "web_error": "Ozon",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -577,7 +577,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -598,7 +598,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 3600.0,
    "price_card": 3492.0,
@@ -615,7 +615,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -629,7 +629,7 @@
    "web_error": "таймаут",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -643,7 +643,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -660,7 +660,7 @@
    "web_error": "Ozon",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -670,7 +670,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -691,7 +691,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2497.0,
    "price_card": 2422.0,
@@ -708,7 +708,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -722,7 +722,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -732,7 +732,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -753,7 +753,7 @@
    "web_error": "WB перенаправил на главную — карточки не",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -767,7 +767,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 3266.0,
    "price_card": 3266.0,
@@ -784,7 +784,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -801,7 +801,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -815,7 +815,7 @@
    "web_error": "таймаут",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -829,7 +829,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -846,7 +846,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -856,7 +856,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -877,7 +877,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2889.0,
    "price_card": 2802.0,
@@ -894,7 +894,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -908,7 +908,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -918,7 +918,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -939,7 +939,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2241.0,
    "price_card": 2173.0,
@@ -956,7 +956,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -970,7 +970,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -987,7 +987,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -1001,7 +1001,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -1015,7 +1015,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2373.0,
    "price_card": 2301.0,
@@ -1032,7 +1032,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -1046,7 +1046,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -1056,7 +1056,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1077,7 +1077,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 3499.0,
    "price_card": 3394.0,
@@ -1094,7 +1094,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -1108,7 +1108,7 @@
    "web_error": "Ozon",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -1118,7 +1118,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1139,7 +1139,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2941.0,
    "price_card": 2852.0,
@@ -1156,7 +1156,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -1170,7 +1170,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -1180,7 +1180,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1201,7 +1201,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -1218,7 +1218,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2988.0,
    "price_card": 2988.0,
@@ -1235,7 +1235,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon"
   },
   {
@@ -1245,7 +1245,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1266,7 +1266,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -1283,7 +1283,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon"
   },
   {
@@ -1293,7 +1293,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1314,7 +1314,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2263.0,
    "price_card": 2195.0,
@@ -1331,7 +1331,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon",
    "price_main": 2170.0,
    "price_card": 1953.0,
@@ -1344,7 +1344,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1365,7 +1365,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -1382,7 +1382,7 @@
    "web_error": "таймаут",
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon"
   },
   {
@@ -1392,7 +1392,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "not_found",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": "на сайте нет товара «Витамины К2 И Д3 (5",
    "freshness": "свежо",
    "seller_status": null,
@@ -1410,7 +1410,7 @@
    "web_error": "WB перенаправил на главную — карточки не",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null
   },
   {
@@ -1424,7 +1424,7 @@
    "web_error": "Ozon увёл в поиск — товар снят с продажи",
    "freshness": "свежо",
    "seller_status": "not_found",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:04Z",
    "seller_error": "артикул не найден в кабинете Ozon"
   },
   {
@@ -1434,7 +1434,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-13T15:15:17Z",
+   "web_checked_at": "2026-12-14T03:15:18Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1455,7 +1455,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 2421.0,
    "price_card": 2348.0,
@@ -1472,7 +1472,7 @@
    "web_error": "Ozon",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:03Z",
+   "seller_checked_at": "2026-12-14T03:15:03Z",
    "seller_error": null
   },
   {
@@ -1486,7 +1486,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-13T15:15:17Z",
+   "seller_checked_at": "2026-12-14T03:15:18Z",
    "seller_error": null,
    "price_main": 1526.0,
    "price_card": 1480.0,

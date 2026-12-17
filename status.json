@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:44:31Z",
+ "generated_at": "2026-12-17T15:15:18Z",
  "summary": {
   "listings": 80,
   "freshness": {
@@ -8,21 +8,33 @@
    "критично": 0,
    "нет данных": 0
   },
-  "problems": 6,
+  "problems": 23,
   "last_run": {
-   "run_id": 517,
-   "started_at": "2026-12-17T13:44:31Z",
-   "finished_at": "2026-12-17T13:44:31Z",
-   "tier": "browser",
-   "platforms": "ozon,wb,ym",
-   "n_ok": 20,
-   "n_error": 0,
-   "n_not_found": 14,
+   "run_id": 518,
+   "started_at": "2026-12-17T15:15:03Z",
+   "finished_at": "2026-12-17T15:15:18Z",
+   "tier": "all",
+   "platforms": "ozon,site,wb,ym",
+   "n_ok": 57,
+   "n_error": 22,
+   "n_not_found": 1,
    "n_out_of_stock": 0,
    "n_captcha": 0
   }
  },
  "runs": [
+  {
+   "run_id": 518,
+   "started_at": "2026-12-17T15:15:03Z",
+   "finished_at": "2026-12-17T15:15:18Z",
+   "tier": "all",
+   "platforms": "ozon,site,wb,ym",
+   "n_ok": 57,
+   "n_error": 22,
+   "n_not_found": 1,
+   "n_out_of_stock": 0,
+   "n_captcha": 0
+  },
   {
    "run_id": 517,
    "started_at": "2026-12-17T13:44:31Z",
@@ -130,21 +142,233 @@
    "n_not_found": 0,
    "n_out_of_stock": 0,
    "n_captcha": 0
-  },
-  {
-   "run_id": 508,
-   "started_at": "2026-12-16T09:15:03Z",
-   "finished_at": "2026-12-16T09:15:03Z",
-   "tier": "priority",
-   "platforms": "wb",
-   "n_ok": 2,
-   "n_error": 0,
-   "n_not_found": 0,
-   "n_out_of_stock": 0,
-   "n_captcha": 0
   }
  ],
  "problems": [
+  {
+   "sku": "Родиола флакон",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "1616",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:37:09Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "SECH64",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "SECH2",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:37:30Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Сеченов",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "2727",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:37:58Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Лецитин",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "7777_NEW",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-10-17T15:56:59Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Теанин",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "1010_NEW",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:38:25Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Ежовик флакон 64",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "2222_NEW",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-10-17T15:57:57Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Ежовик дой пак 64",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "0101_NEW",
+   "region": "msk",
+   "web_status": "error",
+   "web_checked_at": "2026-10-17T15:59:22Z",
+   "web_error": "таймаут",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Ежовик флакон 32",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "1111_NEW",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-10-17T15:59:54Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Бамбук флакон",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "1313",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:38:53Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Активатор дой пак 64",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "8888",
+   "region": "msk",
+   "web_status": "error",
+   "web_checked_at": "2026-10-17T16:01:44Z",
+   "web_error": "таймаут",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Активатор флакон 64",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "6666_NEW",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:39:17Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Активатор флакон 32",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "8080",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:39:43Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Какао 100",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "2626",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:40:15Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "Шоколад 32",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "2323",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:40:42Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "wb1uubkpad",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "6969_NEW",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-10-17T16:04:04Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "wb15rdcxqd",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "1128",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-12-17T13:41:10Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
   {
    "sku": "2HWF60",
    "platform": "ozon",
@@ -155,9 +379,9 @@
    "web_checked_at": "2026-12-17T13:41:44Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "8AON30-4",
@@ -169,9 +393,9 @@
    "web_checked_at": "2026-12-17T13:42:11Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "7MRS90",
@@ -183,9 +407,9 @@
    "web_checked_at": "2026-12-17T13:42:31Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "4VMBI60",
@@ -197,9 +421,9 @@
    "web_checked_at": "2026-10-17T16:07:21Z",
    "web_error": "таймаут",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "4VMBI60",
@@ -208,7 +432,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "not_found",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": "на сайте нет товара «Витамины К2 И Д3 (5",
    "freshness": "свежо",
    "seller_status": null,
@@ -225,9 +449,23 @@
    "web_checked_at": "2026-12-17T13:42:53Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
+  },
+  {
+   "sku": "2288",
+   "platform": "ozon",
+   "owner": "ours",
+   "platform_sku": "2288_NEW",
+   "region": "msk",
+   "web_status": "not_found",
+   "web_checked_at": "2026-10-17T16:08:20Z",
+   "web_error": "Ozon",
+   "freshness": "свежо",
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   }
  ],
  "listings": [
@@ -241,9 +479,9 @@
    "web_checked_at": "2026-12-17T13:37:09Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Родиола флакон",
@@ -252,7 +490,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -273,7 +511,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T12:15:04Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 3133.0,
    "price_card": null,
@@ -290,7 +528,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null,
    "price_main": 2808.0,
    "price_card": 2808.0,
@@ -306,9 +544,9 @@
    "web_checked_at": "2026-12-17T13:37:30Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "SECH64",
@@ -317,7 +555,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -338,7 +576,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T12:15:04Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 4455.0,
    "price_card": 4321.0,
@@ -355,7 +593,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null,
    "price_main": 4708.0,
    "price_card": 4708.0,
@@ -371,9 +609,9 @@
    "web_checked_at": "2026-12-17T13:37:58Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Сеченов",
@@ -382,7 +620,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -403,7 +641,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 6898.0,
    "price_card": 6691.0,
@@ -420,7 +658,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null,
    "price_main": 6262.0,
    "price_card": 6262.0,
@@ -436,9 +674,9 @@
    "web_checked_at": "2026-10-17T15:56:59Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Лецитин",
@@ -447,7 +685,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -468,7 +706,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 1959.0,
    "price_card": 1900.0,
@@ -485,7 +723,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -498,9 +736,9 @@
    "web_checked_at": "2026-12-17T13:38:25Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Теанин",
@@ -509,7 +747,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -530,7 +768,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 2079.0,
    "price_card": 2016.0,
@@ -547,7 +785,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -560,9 +798,9 @@
    "web_checked_at": "2026-10-17T15:57:57Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Ежовик флакон 64",
@@ -571,7 +809,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -592,7 +830,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 3225.0,
    "price_card": 3128.0,
@@ -609,7 +847,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -622,9 +860,9 @@
    "web_checked_at": "2026-10-17T15:59:22Z",
    "web_error": "таймаут",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Ежовик дой пак 64",
@@ -637,7 +875,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -653,9 +891,9 @@
    "web_checked_at": "2026-10-17T15:59:54Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Ежовик флакон 32",
@@ -664,7 +902,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -685,7 +923,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 2275.0,
    "price_card": 2206.0,
@@ -702,7 +940,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -715,9 +953,9 @@
    "web_checked_at": "2026-12-17T13:38:53Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Бамбук флакон",
@@ -726,7 +964,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -747,7 +985,7 @@
    "web_error": "WB перенаправил на главную — карточки не",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null
   },
   {
@@ -761,7 +999,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null,
    "price_main": 2281.0,
    "price_card": 2281.0,
@@ -778,7 +1016,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -795,7 +1033,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -808,9 +1046,9 @@
    "web_checked_at": "2026-10-17T16:01:44Z",
    "web_error": "таймаут",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Активатор дой пак 64",
@@ -823,7 +1061,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -839,9 +1077,9 @@
    "web_checked_at": "2026-12-17T13:39:17Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Активатор флакон 64",
@@ -850,7 +1088,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -871,7 +1109,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 2889.0,
    "price_card": 2802.0,
@@ -888,7 +1126,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -901,9 +1139,9 @@
    "web_checked_at": "2026-12-17T13:39:43Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Активатор флакон 32",
@@ -912,7 +1150,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -933,7 +1171,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 2129.0,
    "price_card": 2065.0,
@@ -950,7 +1188,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -964,7 +1202,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -981,7 +1219,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -994,9 +1232,9 @@
    "web_checked_at": "2026-12-17T13:40:15Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Какао 100",
@@ -1009,7 +1247,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 2140.0,
    "price_card": 2075.0,
@@ -1026,7 +1264,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -1039,9 +1277,9 @@
    "web_checked_at": "2026-12-17T13:40:42Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "Шоколад 32",
@@ -1050,7 +1288,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1071,7 +1309,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 1597.0,
    "price_card": 1549.0,
@@ -1088,7 +1326,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -1101,9 +1339,9 @@
    "web_checked_at": "2026-10-17T16:04:04Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "wb1uubkpad",
@@ -1112,7 +1350,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1133,7 +1371,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 1831.0,
    "price_card": 1776.0,
@@ -1150,7 +1388,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null
   },
   {
@@ -1163,9 +1401,9 @@
    "web_checked_at": "2026-12-17T13:41:10Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "wb15rdcxqd",
@@ -1174,7 +1412,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1195,7 +1433,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -1212,7 +1450,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:18Z",
    "seller_error": null,
    "price_main": 3241.0,
    "price_card": 3241.0,
@@ -1228,9 +1466,9 @@
    "web_checked_at": "2026-12-17T13:41:44Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "2HWF60",
@@ -1239,7 +1477,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1260,7 +1498,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -1276,9 +1514,9 @@
    "web_checked_at": "2026-12-17T13:42:11Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "8AON30-4",
@@ -1287,7 +1525,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1308,7 +1546,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 1509.0,
    "price_card": 1463.0,
@@ -1324,9 +1562,9 @@
    "web_checked_at": "2026-12-17T13:42:31Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "7MRS90",
@@ -1335,7 +1573,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1356,7 +1594,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": null,
    "price_card": null,
@@ -1372,9 +1610,9 @@
    "web_checked_at": "2026-10-17T16:07:21Z",
    "web_error": "таймаут",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "4VMBI60",
@@ -1383,7 +1621,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "not_found",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": "на сайте нет товара «Витамины К2 И Д3 (5",
    "freshness": "свежо",
    "seller_status": null,
@@ -1401,7 +1639,7 @@
    "web_error": "WB перенаправил на главную — карточки не",
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null
   },
   {
@@ -1414,9 +1652,9 @@
    "web_checked_at": "2026-12-17T13:42:53Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "not_found",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": "артикул не найден в кабинете Ozon"
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "9VWA30-5",
@@ -1425,7 +1663,7 @@
    "platform_sku": null,
    "region": "msk",
    "web_status": "ok",
-   "web_checked_at": "2026-12-17T03:15:17Z",
+   "web_checked_at": "2026-12-17T15:15:17Z",
    "web_error": null,
    "freshness": "свежо",
    "seller_status": null,
@@ -1446,7 +1684,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 1506.0,
    "price_card": 1460.0,
@@ -1462,9 +1700,9 @@
    "web_checked_at": "2026-10-17T16:08:20Z",
    "web_error": "Ozon",
    "freshness": "свежо",
-   "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:04Z",
-   "seller_error": null
+   "seller_status": "error",
+   "seller_checked_at": "2026-12-17T15:15:03Z",
+   "seller_error": "collector crashed"
   },
   {
    "sku": "2288",
@@ -1477,7 +1715,7 @@
    "web_error": null,
    "freshness": "свежо",
    "seller_status": "ok",
-   "seller_checked_at": "2026-12-17T03:15:17Z",
+   "seller_checked_at": "2026-12-17T15:15:17Z",
    "seller_error": null,
    "price_main": 1443.0,
    "price_card": 1399.0,

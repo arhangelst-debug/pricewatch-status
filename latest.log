@@ -1,12 +1,3 @@
-09:15:04 INFO    pricewatch: прогон #542: ok 2/2, out_of_stock 0, not_found 0, error 0, captcha 0
-09:15:04 WARNING pricewatch: GSHEET_ID / GOOGLE_SA_JSON не заданы — табло в Google не выгружено (см. `pricewatch board`)
-09:15:04 INFO    pricewatch.status: статус экспортирован в /opt/pricewatch/data/public (80 листингов, 23 проблем)
-12:15:03 INFO    pricewatch.registry: Справочники (csv): товаров 24, листингов 80, долей 6
-12:15:03 INFO    pricewatch: wb_web: выключен в config.yaml — пропуск
-12:15:03 INFO    pricewatch.wb_seller: старт: листингов 2, регионы ['msk']
-12:15:04 INFO    pricewatch.wb_seller: в кабинете вне базы знаний: 5 (Д3_К2_600, Ежовик премиум, Активатор премиум, Шоколад плитки, Какао 500)
-12:15:04 INFO    pricewatch.wb_seller: готово: 2 наблюдений
-12:15:04 INFO    pricewatch: wb_seller: ok 2/2, out_of_stock 0, not_found 0, error 0, captcha 0
 12:15:04 INFO    pricewatch: прогон #543: ok 2/2, out_of_stock 0, not_found 0, error 0, captcha 0
 12:15:04 WARNING pricewatch: GSHEET_ID / GOOGLE_SA_JSON не заданы — табло в Google не выгружено (см. `pricewatch board`)
 12:15:04 INFO    pricewatch.status: статус экспортирован в /opt/pricewatch/data/public (80 листингов, 23 проблем)
@@ -198,3 +189,12 @@ RuntimeError: ozon prices: http 403: {"code":7, "message":"Company is blocked, p
 09:15:03 INFO    pricewatch: wb_seller: ok 2/2, out_of_stock 0, not_found 0, error 0, captcha 0
 09:15:03 INFO    pricewatch: прогон #556: ok 2/2, out_of_stock 0, not_found 0, error 0, captcha 0
 09:15:03 WARNING pricewatch: GSHEET_ID / GOOGLE_SA_JSON не заданы — табло в Google не выгружено (см. `pricewatch board`)
+09:15:04 INFO    pricewatch.status: статус экспортирован в /opt/pricewatch/data/public (80 листингов, 23 проблем)
+12:15:03 INFO    pricewatch.registry: Справочники (csv): товаров 24, листингов 80, долей 6
+12:15:03 INFO    pricewatch: wb_web: выключен в config.yaml — пропуск
+12:15:03 INFO    pricewatch.wb_seller: старт: листингов 2, регионы ['msk']
+12:15:03 INFO    pricewatch.wb_seller: в кабинете вне базы знаний: 5 (Д3_К2_600, Ежовик премиум, Активатор премиум, Шоколад плитки, Какао 500)
+12:15:03 INFO    pricewatch.wb_seller: готово: 2 наблюдений
+12:15:03 INFO    pricewatch: wb_seller: ok 2/2, out_of_stock 0, not_found 0, error 0, captcha 0
+12:15:03 INFO    pricewatch: прогон #557: ok 2/2, out_of_stock 0, not_found 0, error 0, captcha 0
+12:15:03 WARNING pricewatch: GSHEET_ID / GOOGLE_SA_JSON не заданы — табло в Google не выгружено (см. `pricewatch board`)

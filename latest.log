@@ -1,36 +1,3 @@
-16:44:58 INFO    pricewatch.registry: Справочники (csv): товаров 24, листингов 80, долей 6
-16:44:58 INFO    pricewatch: import: прогон #545: ok 20/34, out_of_stock 0, not_found 14, error 0, captcha 0
-16:44:58 INFO    pricewatch.status: статус экспортирован в /opt/pricewatch/data/public (80 листингов, 23 проблем)
-16:45:03 INFO    pricewatch.telegram: telegram: 1 сообщ. отправлено через GitHub Actions (rich)
-18:15:03 INFO    pricewatch.registry: Справочники (csv): товаров 24, листингов 80, долей 6
-18:15:03 INFO    pricewatch: ozon_web: коллектора нет — пропуск
-18:15:03 INFO    pricewatch.ozon_seller: старт: листингов 22, регионы ['msk']
-18:15:03 ERROR   pricewatch.ozon_seller: коллектор упал: ozon prices: http 403: {"code":7, "message":"Company is blocked, please contact support"}
-Traceback (most recent call last):
-  File "/opt/pricewatch/pricewatch/collectors/base.py", line 48, in run
-    observations = self.collect(listings, regions)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/pricewatch/pricewatch/collectors/ozon_seller.py", line 77, in collect
-    prices = self.fetch_prices(client, offer_ids)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/pricewatch/pricewatch/collectors/ozon_seller.py", line 60, in fetch_prices
-    raise RuntimeError(f"ozon prices: http {r.status_code}: {r.text[:300]}")
-RuntimeError: ozon prices: http 403: {"code":7, "message":"Company is blocked, please contact support"}
-18:15:03 INFO    pricewatch.ozon_seller: готово: 22 наблюдений
-18:15:04 INFO    pricewatch: ozon_seller: ok 0/22, out_of_stock 0, not_found 0, error 22, captcha 0
-18:15:04 INFO    pricewatch.site_web: старт: листингов 18, регионы ['msk']
-18:15:17 INFO    pricewatch.site_web: готово: 18 наблюдений
-18:15:17 INFO    pricewatch: site_web: ok 17/18, out_of_stock 0, not_found 1, error 0, captcha 0
-18:15:17 INFO    pricewatch: site_seller: коллектора нет — пропуск
-18:15:17 INFO    pricewatch: wb_web: выключен в config.yaml — пропуск
-18:15:17 INFO    pricewatch.wb_seller: старт: листингов 24, регионы ['msk']
-18:15:17 INFO    pricewatch.wb_seller: в кабинете вне базы знаний: 5 (Д3_К2_600, Ежовик премиум, Активатор премиум, Шоколад плитки, Какао 500)
-18:15:17 INFO    pricewatch.wb_seller: готово: 24 наблюдений
-18:15:17 INFO    pricewatch: wb_seller: ok 24/24, out_of_stock 0, not_found 0, error 0, captcha 0
-18:15:17 INFO    pricewatch: ym_web: коллектора нет — пропуск
-18:15:17 INFO    pricewatch.ym_seller: старт: листингов 16, регионы ['msk']
-18:15:18 INFO    pricewatch.ym_seller: готово: 16 наблюдений
-18:15:18 INFO    pricewatch: ym_seller: ok 16/16, out_of_stock 0, not_found 0, error 0, captcha 0
 18:15:18 INFO    pricewatch: прогон #546: ok 57/80, out_of_stock 0, not_found 1, error 22, captcha 0
 18:15:18 WARNING pricewatch: GSHEET_ID / GOOGLE_SA_JSON не заданы — табло в Google не выгружено (см. `pricewatch board`)
 18:15:18 INFO    pricewatch.status: статус экспортирован в /opt/pricewatch/data/public (80 листингов, 23 проблем)
@@ -198,3 +165,36 @@ RuntimeError: ozon prices: http 403: {"code":7, "message":"Company is blocked, p
 15:15:04 INFO    pricewatch.status: статус экспортирован в /opt/pricewatch/data/public (80 листингов, 23 проблем)
 16:44:46 INFO    pricewatch.registry: Справочники (csv): товаров 24, листингов 80, долей 6
 16:44:46 INFO    pricewatch: import: прогон #559: ok 20/34, out_of_stock 0, not_found 14, error 0, captcha 0
+16:44:46 INFO    pricewatch.status: статус экспортирован в /opt/pricewatch/data/public (80 листингов, 23 проблем)
+16:44:51 INFO    pricewatch.telegram: telegram: 1 сообщ. отправлено через GitHub Actions (rich)
+18:15:04 INFO    pricewatch.registry: Справочники (csv): товаров 24, листингов 80, долей 6
+18:15:04 INFO    pricewatch: ozon_web: коллектора нет — пропуск
+18:15:04 INFO    pricewatch.ozon_seller: старт: листингов 22, регионы ['msk']
+18:15:04 ERROR   pricewatch.ozon_seller: коллектор упал: ozon prices: http 403: {"code":7, "message":"Company is blocked, please contact support"}
+Traceback (most recent call last):
+  File "/opt/pricewatch/pricewatch/collectors/base.py", line 48, in run
+    observations = self.collect(listings, regions)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pricewatch/pricewatch/collectors/ozon_seller.py", line 77, in collect
+    prices = self.fetch_prices(client, offer_ids)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pricewatch/pricewatch/collectors/ozon_seller.py", line 60, in fetch_prices
+    raise RuntimeError(f"ozon prices: http {r.status_code}: {r.text[:300]}")
+RuntimeError: ozon prices: http 403: {"code":7, "message":"Company is blocked, please contact support"}
+18:15:04 INFO    pricewatch.ozon_seller: готово: 22 наблюдений
+18:15:04 INFO    pricewatch: ozon_seller: ok 0/22, out_of_stock 0, not_found 0, error 22, captcha 0
+18:15:04 INFO    pricewatch.site_web: старт: листингов 18, регионы ['msk']
+18:15:17 INFO    pricewatch.site_web: готово: 18 наблюдений
+18:15:17 INFO    pricewatch: site_web: ok 17/18, out_of_stock 0, not_found 1, error 0, captcha 0
+18:15:17 INFO    pricewatch: site_seller: коллектора нет — пропуск
+18:15:17 INFO    pricewatch: wb_web: выключен в config.yaml — пропуск
+18:15:17 INFO    pricewatch.wb_seller: старт: листингов 24, регионы ['msk']
+18:15:17 INFO    pricewatch.wb_seller: в кабинете вне базы знаний: 5 (Д3_К2_600, Ежовик премиум, Активатор премиум, Шоколад плитки, Какао 500)
+18:15:17 INFO    pricewatch.wb_seller: готово: 24 наблюдений
+18:15:17 INFO    pricewatch: wb_seller: ok 24/24, out_of_stock 0, not_found 0, error 0, captcha 0
+18:15:17 INFO    pricewatch: ym_web: коллектора нет — пропуск
+18:15:17 INFO    pricewatch.ym_seller: старт: листингов 16, регионы ['msk']
+18:15:18 INFO    pricewatch.ym_seller: готово: 16 наблюдений
+18:15:18 INFO    pricewatch: ym_seller: ok 16/16, out_of_stock 0, not_found 0, error 0, captcha 0
+18:15:18 INFO    pricewatch: прогон #560: ok 57/80, out_of_stock 0, not_found 1, error 22, captcha 0
+18:15:18 WARNING pricewatch: GSHEET_ID / GOOGLE_SA_JSON не заданы — табло в Google не выгружено (см. `pricewatch board`)
